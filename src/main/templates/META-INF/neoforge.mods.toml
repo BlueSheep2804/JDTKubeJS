@@ -1,18 +1,16 @@
 modLoader="javafml"
 loaderVersion="${loader_version_range}"
-#issueTrackerURL="https://change.me.to.your.issue.tracker.example.invalid/"
+issueTrackerURL="https://github.com/BlueSheep2804/JDTKubeJS/issues"
 license="${mod_license}"
 
 [[mods]]
 modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
-#displayURL="https://change.me.to.your.mods.homepage.example.invalid/"
-#logoFile="examplemod.png"
-#credits=""
+displayURL="https://github.com/BlueSheep2804/JDTKubeJS"
 authors="BlueSheep2804"
 description='''
-Example mod description.
+Adds KubeJS compatibility for Just Dire Things recipes.
 '''
 
 [[mixins]]
@@ -24,7 +22,6 @@ config="${mod_id}.mixins.json"
 [[dependencies.${mod_id}]]
     modId="neoforge"
     type="required"
-    versionRange="[${neo_version},)"
     ordering="NONE"
     side="BOTH"
 
