@@ -14,7 +14,7 @@ import org.spongepowered.asm.mixin.Mixin;
 
 import java.util.List;
 
-@Mixin(FluidDropRecipeCategory.class)
+@Mixin(value = FluidDropRecipeCategory.class, remap = false)
 public abstract class FluidDropRecipeCategoryMixin implements IRecipeCategory<FluidDropRecipe> {
     @Override
     public @Nullable ResourceLocation getRegistryName(@NotNull FluidDropRecipe recipe) {

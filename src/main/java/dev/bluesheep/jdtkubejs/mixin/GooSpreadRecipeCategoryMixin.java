@@ -14,7 +14,7 @@ import org.spongepowered.asm.mixin.Mixin;
 
 import java.util.List;
 
-@Mixin(GooSpreadRecipeCategory.class)
+@Mixin(value = GooSpreadRecipeCategory.class, remap = false)
 public abstract class GooSpreadRecipeCategoryMixin implements IRecipeCategory<GooSpreadRecipe> {
     @Override
     public @Nullable ResourceLocation getRegistryName(@NotNull GooSpreadRecipe recipe) {
