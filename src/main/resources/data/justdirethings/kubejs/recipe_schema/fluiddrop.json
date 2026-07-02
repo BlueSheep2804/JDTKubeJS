@@ -1,0 +1,27 @@
+{
+  "keys": [
+    {
+      "name": "id",
+      "role": "other",
+      "type": "id"
+    },
+    {
+      "name": "catalyst",
+      "role": "input",
+      "type": {
+        "type": "resource_key",
+        "registry": "item"
+      }
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": "block_state"
+    },
+    {
+      "name": "output",
+      "role": "output",
+      "type": "block_state"
+    }
+  ]
+}

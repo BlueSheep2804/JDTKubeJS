@@ -1,0 +1,29 @@
+{
+  "keys": [
+    {
+      "name": "id",
+      "role": "other",
+      "type": "id"
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": "jdtkubejs:block_tag_ingredient"
+    },
+    {
+      "name": "output",
+      "role": "output",
+      "type": "block_state"
+    },
+    {
+      "name": "tierRequirement",
+      "role": "input",
+      "type": "int"
+    },
+    {
+      "name": "craftingDuration",
+      "role": "input",
+      "type": "ticks"
+    }
+  ]
+}
